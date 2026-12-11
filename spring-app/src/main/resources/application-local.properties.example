@@ -1,0 +1,5 @@
+# application-local.properties 로 복사한 뒤 값을 채운다 (이 예시 파일에는 진짜 값을 쓰지 않는다)
+# Supabase > Connect > Direct > Session pooler 값을 쓴다
+spring.datasource.url=jdbc:postgresql://<HOST>:5432/postgres?sslmode=require
+spring.datasource.username=postgres.<PROJECT_REF>
+spring.datasource.password=<PASSWORD>
