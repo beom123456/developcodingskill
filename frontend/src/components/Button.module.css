@@ -1,0 +1,59 @@
+/* 스펙: docs/design/reference-dashboard.md > Button */
+
+/* 모든 종류가 같이 쓰는 모양 */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  height: var(--control-height);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-control);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* 디자인에 없는 상태라 직접 정한 값 */
+.button:hover:not(:disabled) {
+  filter: brightness(0.95);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 종류별 색. Button.tsx의 variant 이름과 클래스 이름이 같아야 한다. */
+.secondary {
+  background: var(--color-surface);
+  border-color: var(--color-border-control);
+  color: var(--color-text);
+}
+
+.primary {
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  box-shadow: none;
+}
+
+.danger {
+  background: var(--color-danger);
+  border-color: var(--color-danger-border);
+  color: var(--color-text-inverse);
+}
+
+.dark {
+  background: var(--color-neutral-strong);
+  color: var(--color-text-inverse);
+}

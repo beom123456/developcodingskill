@@ -1,0 +1,38 @@
+/* 스펙: docs/design/reference-dashboard.md > Table (원본 디자인에 표가 없어 목록 스타일에서 정한 값) */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.table th,
+.table td {
+  padding: var(--space-5) var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.table tbody tr:hover {
+  background: var(--color-surface-hover);
+}
+
+.right {
+  text-align: right !important; /* th, td 기본 왼쪽 정렬보다 우선 */
+}
+
+.empty {
+  padding: var(--space-8);
+  text-align: center;
+  color: var(--color-text-muted);
+}

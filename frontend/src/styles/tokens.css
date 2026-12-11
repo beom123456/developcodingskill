@@ -1,0 +1,95 @@
+/*
+ * 디자인 토큰 (색, 글꼴, 여백, 모서리, 그림자)
+ *
+ * 출처: Figma Community "Customer Support Chat Dashboard UI – SaaS Admin Panel"
+ *       (Rashmi, 프레임 "Chatform 6", 2026-12-11에 읽음)
+ * 부품별 사용법은 docs/design/reference-dashboard.md를 본다.
+ *
+ * 규칙: 컴포넌트 CSS(*.module.css)에는 값(#1d7ad6, 12px)을 직접 쓰지 않고
+ *       var(--color-primary)처럼 이 파일의 변수만 쓴다.
+ */
+:root {
+  /* ── 색: 배경 ─────────────────────────────── */
+  --color-bg-app: #fbfbfb;          /* 페이지 전체 배경 */
+  --color-surface: #ffffff;         /* 패널, 카드, 보조 버튼 */
+  --color-surface-subtle: #fdfdfd;  /* 왼쪽 메뉴 영역 */
+  --color-surface-muted: #fafafa;   /* 검색칸, 메모 입력칸 */
+  --color-surface-selected: #f2f2f2;/* 선택된 메뉴 항목 */
+  --color-surface-hover: #f3f4f6;   /* 마우스 올림, 회색 말풍선 */
+
+  /* ── 색: 테두리 ───────────────────────────── */
+  --color-border: #f3f3f3;          /* 패널 사이 구분선 */
+  --color-border-card: #ededed;     /* 카드 테두리 */
+  --color-border-control: #ebeaef;  /* 버튼 테두리 */
+  --color-border-input: #edecf1;    /* 입력칸, 선택된 메뉴 테두리 */
+
+  /* ── 색: 글자 ─────────────────────────────── */
+  --color-text: #000000;            /* 본문, 메뉴 이름 */
+  --color-text-strong: #414651;     /* 목록 제목 (Gray/700) */
+  --color-text-secondary: #535862;  /* 보조 설명 (Gray/600) */
+  --color-text-muted: #777583;      /* 라벨, 숫자, 섹션 제목 */
+  --color-text-placeholder: #797782;/* 입력칸 안내 문구 */
+  --color-text-inverse: #ffffff;    /* 색 배경 위 글자 */
+
+  /* ── 색: 의미 ─────────────────────────────── */
+  --color-primary: #1d7ad6;         /* 주요 버튼, 선택 테두리 */
+  --color-primary-subtle: #eff6fe;  /* 선택된 필터 칩 배경 */
+  --color-info-subtle: #e9f1fc;     /* 안내 알림 배경 */
+  --color-info-text: #557697;       /* 안내 알림 글자 */
+  --color-success: #12b76a;         /* 연결됨, 온라인 (Success/500) */
+  --color-warning: #d38329;         /* 주의, 로그인 필요 */
+  --color-danger: #d44928;          /* 위험 버튼(삭제), 실패 */
+  --color-danger-border: #a93212;   /* 위험 버튼 테두리 */
+  --color-neutral-strong: #2f3035;  /* 진한 버튼(닫기) */
+
+  /* ── 글꼴 ─────────────────────────────────── */
+  /* Inter는 설치하지 않았다. 없으면 시스템 글꼴로 보인다. */
+  --font-family: 'Inter', system-ui, 'Segoe UI', 'Malgun Gothic', sans-serif;
+
+  --font-size-xs: 10px;             /* 숫자 배지, 안내 알림 */
+  --font-size-sm: 12px;             /* 버튼, 라벨, 보조 설명 */
+  --font-size-md: 14px;             /* 본문, 메뉴, 목록 제목 */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --line-height-tight: 14px;        /* 버튼 글자 */
+  --line-height-sm: 16px;
+  --line-height-md: 18px;           /* 12px 보조 설명 */
+  --line-height-lg: 20px;           /* 14px 목록 제목 */
+
+  /* ── 여백 (padding, gap) ──────────────────── */
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 6px;
+  --space-4: 8px;
+  --space-5: 10px;
+  --space-6: 12px;
+  --space-7: 16px;
+  --space-8: 24px;
+
+  /* ── 모서리 둥글기 ────────────────────────── */
+  --radius-xs: 2px;                 /* 숫자 배지 */
+  --radius-sm: 4px;                 /* 메뉴 항목, 검색칸 */
+  --radius-md: 6px;                 /* 버튼, 필터 칩, 안내 알림 */
+  --radius-lg: 8px;                 /* 메모 입력칸 */
+  --radius-xl: 12px;                /* 카드 */
+  --radius-full: 9999px;            /* 아바타, 상태 점 */
+
+  /* ── 그림자 ───────────────────────────────── */
+  --shadow-control: 0 1px 1px rgba(0, 0, 0, 0.1); /* 버튼, 칩 */
+
+  /* ── 크기 ─────────────────────────────────── */
+  --control-height: 29px;           /* 버튼, 필터 칩 */
+  --input-height: 31px;             /* 검색칸, 메뉴 항목 */
+  --icon-size-sm: 12px;
+  --icon-size-md: 16px;
+  --status-dot-size: 8px;
+
+  /* ── 레이아웃 ─────────────────────────────── */
+  --layout-header-height: 62px;
+  --layout-rail-width: 52px;        /* 맨 왼쪽 아이콘 줄 */
+  --layout-sidebar-width: 217px;    /* 메뉴 목록 */
+  --layout-detail-width: 317px;     /* 오른쪽 상세 패널 */
+}
